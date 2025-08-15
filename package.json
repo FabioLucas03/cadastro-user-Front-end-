@@ -1,0 +1,16 @@
+{
+  "name": "react.estudo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cd cadastro-users && npm run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "prop-types": "^15.8.1"
+  }
+}
